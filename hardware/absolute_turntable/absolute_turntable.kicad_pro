@@ -489,7 +489,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "base_direct_midi.kicad_pro",
+    "filename": "absolute_turntable.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -525,7 +525,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "gerbers/",
+      "plot": "svg/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -657,8 +657,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "base_direct_midi.kicad_sch",
-        "name": "base_direct_midi",
+        "filename": "absolute_turntable.kicad_sch",
+        "name": "absolute_turntable",
         "uuid": "e7be61fd-0307-5570-809c-f8064a0663a7"
       }
     ],
@@ -668,7 +668,7 @@
   "sheets": [
     [
       "e7be61fd-0307-5570-809c-f8064a0663a7",
-      "base_direct_midi"
+      "absolute_turntable"
     ]
   ],
   "text_variables": {},

@@ -2100,7 +2100,7 @@
 		)
 		(uuid "3085d022-d074-5814-8f0d-82d010d2aab0")
 	)
-	(text "Quadrature A/B | direct RC readout"
+	(text "Sense 9/10 | direct RC readout"
 		(exclude_from_sim no)
 		(at 83.82 96.52 0)
 		(effects
@@ -2278,7 +2278,7 @@
 		)
 		(uuid "b6333e99-ba09-5fb6-b12a-3900d2fe15b5")
 	)
-	(text "PCB revision: use base_direct_midi.kicad_pcb. The historical imported PCB is a separate design."
+	(text "PCB layout: use absolute_turntable.kicad_pcb."
 		(exclude_from_sim no)
 		(at 15.24 185.42 0)
 		(effects
@@ -3919,7 +3919,7 @@
 		)
 		(uuid "fc35cb02-f51d-5fb5-81cf-e449933aaead")
 	)
-	(label "SENSE_4"
+	(label "SENSE_6"
 		(at 58.42 151.13 180)
 		(effects
 			(font
@@ -4179,7 +4179,7 @@
 		)
 		(uuid "4e42871d-f657-5760-9d26-ea6e1a13552c")
 	)
-	(label "SENSE_7"
+	(label "SENSE_2"
 		(at 58.42 158.75 180)
 		(effects
 			(font
@@ -4189,7 +4189,7 @@
 		)
 		(uuid "4eb4dec1-d4f1-5eb9-8148-67e42c3a5caf")
 	)
-	(label "SENSE_6"
+	(label "SENSE_4"
 		(at 58.42 153.67 180)
 		(effects
 			(font
@@ -4209,7 +4209,7 @@
 		)
 		(uuid "5906aa1d-41d2-5f71-85ca-ee7e9198ae63")
 	)
-	(label "QUAD_B"
+	(label "SENSE_10"
 		(at 199.39 107.95 0)
 		(effects
 			(font
@@ -4219,7 +4219,7 @@
 		)
 		(uuid "5927d018-bdf5-5ed9-ad2a-59f21cac608f")
 	)
-	(label "SENSE_3"
+	(label "SENSE_7"
 		(at 58.42 146.05 180)
 		(effects
 			(font
@@ -4239,7 +4239,7 @@
 		)
 		(uuid "64dae78f-bb89-5059-a0c4-6f0e84d64b9d")
 	)
-	(label "SENSE_1"
+	(label "SENSE_3"
 		(at 58.42 140.97 180)
 		(effects
 			(font
@@ -4259,7 +4259,7 @@
 		)
 		(uuid "6b4ca8e0-ae3d-5ace-9ba3-13af9b42a298")
 	)
-	(label "SENSE_5"
+	(label "SENSE_8"
 		(at 58.42 148.59 180)
 		(effects
 			(font
@@ -4269,7 +4269,7 @@
 		)
 		(uuid "74cbaa2b-2c57-5889-8a0a-e2fe342523af")
 	)
-	(label "QUAD_A"
+	(label "SENSE_1"
 		(at 58.42 135.89 180)
 		(effects
 			(font
@@ -4349,7 +4349,7 @@
 		)
 		(uuid "88fd6da9-6a63-5957-957d-b0bb2b8f1b96")
 	)
-	(label "QUAD_A"
+	(label "SENSE_9"
 		(at 133.35 107.95 0)
 		(effects
 			(font
@@ -4439,7 +4439,7 @@
 		)
 		(uuid "a8fdc7be-9e13-5f5d-a63b-2bee1f98ec1a")
 	)
-	(label "SENSE_8"
+	(label "SENSE_9"
 		(at 58.42 161.29 180)
 		(effects
 			(font
@@ -4509,7 +4509,7 @@
 		)
 		(uuid "bdd6e01b-c830-5661-8050-4a0c4ac58ff8")
 	)
-	(label "QUAD_B"
+	(label "SENSE_10"
 		(at 58.42 133.35 180)
 		(effects
 			(font
@@ -4609,7 +4609,7 @@
 		)
 		(uuid "dc0d21cb-1b1a-5238-be69-d4c44a627701")
 	)
-	(label "SENSE_2"
+	(label "SENSE_5"
 		(at 58.42 143.51 180)
 		(effects
 			(font
@@ -4790,7 +4790,7 @@
 			(uuid "2d6e56ae-6e4d-5e90-bde8-8ffd57e485c0")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C2")
 					(unit 1)
@@ -4869,7 +4869,7 @@
 			(uuid "58626903-4318-577c-958e-77007db63c64")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R9")
 					(unit 1)
@@ -4948,7 +4948,7 @@
 			(uuid "e3ae6061-96ca-5abc-beaa-3c4f5a3f914a")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R22")
 					(unit 1)
@@ -5027,7 +5027,7 @@
 			(uuid "46fc1484-e139-5ac6-a00a-fcc106dbbd3e")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R12")
 					(unit 1)
@@ -5112,7 +5112,7 @@
 			(uuid "1b2832f3-678f-5dbf-852b-de9c97f9f866")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U9")
 					(unit 1)
@@ -5197,7 +5197,7 @@
 			(uuid "725bd9c6-8100-5c79-bba5-c788fd99c857")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U3")
 					(unit 1)
@@ -5276,7 +5276,7 @@
 			(uuid "ff1a8bd9-e002-5b00-9dd6-73b59cc189e4")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R6")
 					(unit 1)
@@ -5358,7 +5358,7 @@
 			(uuid "2c268a4b-52be-51bb-8935-3239dd29c985")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "J1")
 					(unit 1)
@@ -5437,7 +5437,7 @@
 			(uuid "f70bc2d6-c1d8-5bb5-938e-700167f07037")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R4")
 					(unit 1)
@@ -5516,7 +5516,7 @@
 			(uuid "cb844653-621b-5ebc-97c2-b1dc05f1424e")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C10")
 					(unit 1)
@@ -5603,7 +5603,7 @@
 			(uuid "9a4b7c1e-2d3f-4b58-8c6a-0e1f2a3b4c53")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "Q1")
 					(unit 1)
@@ -5682,7 +5682,7 @@
 			(uuid "6c5d51bf-4f2f-5ee7-9397-33551b0f7c42")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R11")
 					(unit 1)
@@ -5767,7 +5767,7 @@
 			(uuid "df9a2829-7a01-5486-9c2f-b91366643bf3")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U5")
 					(unit 1)
@@ -5846,7 +5846,7 @@
 			(uuid "ce8c2736-6e8f-53b6-b7a7-e11374bb67c6")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C7")
 					(unit 1)
@@ -5931,7 +5931,7 @@
 			(uuid "a79e56a0-e073-5d18-9775-7b9b53377ad9")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U2")
 					(unit 1)
@@ -6016,7 +6016,7 @@
 			(uuid "3f7adc9e-beb2-5615-9d00-2c709625ac9a")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U4")
 					(unit 1)
@@ -6101,7 +6101,7 @@
 			(uuid "5b52a16b-5d78-5956-abac-7d090217eeb6")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U7")
 					(unit 1)
@@ -6180,7 +6180,7 @@
 			(uuid "f8c35e82-26f1-5950-ab76-f4a2fb66be4b")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C1")
 					(unit 1)
@@ -6265,7 +6265,7 @@
 			(uuid "888f6c02-347a-516b-99d0-54ace3377e62")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U6")
 					(unit 1)
@@ -6344,7 +6344,7 @@
 			(uuid "70a120e2-45c8-56f9-926c-f025991a55f2")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C11")
 					(unit 1)
@@ -6423,7 +6423,7 @@
 			(uuid "e29e80c0-e294-522e-b3d5-0fa4a48f239d")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C8")
 					(unit 1)
@@ -6502,7 +6502,7 @@
 			(uuid "3c616280-520b-526d-ac58-38b46c86d353")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R17")
 					(unit 1)
@@ -6581,7 +6581,7 @@
 			(uuid "de1b8c93-7ec7-59a3-987a-4e024a8d0fb2")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C5")
 					(unit 1)
@@ -6658,7 +6658,7 @@
 			(uuid "6127462b-439b-5c55-a7ca-5ff55ae3056b")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "#FLG002")
 					(unit 1)
@@ -6737,7 +6737,7 @@
 			(uuid "9f60ad4c-627c-57fa-b520-b7371da9a39a")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C6")
 					(unit 1)
@@ -6816,7 +6816,7 @@
 			(uuid "5b908cec-977e-59e7-b691-303881d9dd8d")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C9")
 					(unit 1)
@@ -6895,7 +6895,7 @@
 			(uuid "677845d2-d264-5937-9279-97f1e0f6a5c4")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R13")
 					(unit 1)
@@ -6974,7 +6974,7 @@
 			(uuid "1bdcd266-0ad9-5fbd-bd5a-548efa2de906")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C4")
 					(unit 1)
@@ -7053,7 +7053,7 @@
 			(uuid "922a1cac-26cd-551f-8825-4658cb0475b5")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R7")
 					(unit 1)
@@ -7138,7 +7138,7 @@
 			(uuid "c9bab3be-3461-577d-aa78-6e1601d2f322")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U8")
 					(unit 1)
@@ -7217,7 +7217,7 @@
 			(uuid "4b18fff2-3dfd-5df3-ba6b-0ea327f0998b")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "C3")
 					(unit 1)
@@ -7296,7 +7296,7 @@
 			(uuid "defce88b-3dd4-57d4-8eae-a74b827c9e34")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R21")
 					(unit 1)
@@ -7381,7 +7381,7 @@
 			(uuid "548ee5d5-928b-5230-aee7-dc487bc99c02")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U11")
 					(unit 1)
@@ -7460,7 +7460,7 @@
 			(uuid "99f10686-d579-5bda-aa04-a5fbad384b9e")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R23")
 					(unit 1)
@@ -7539,7 +7539,7 @@
 			(uuid "1d809057-787f-58c7-ba34-28a81e731673")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R5")
 					(unit 1)
@@ -7616,7 +7616,7 @@
 			(uuid "33e59c49-80ae-595e-bab7-3cda1c03744d")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "#FLG003")
 					(unit 1)
@@ -7695,7 +7695,7 @@
 			(uuid "b3d937fe-a840-56fb-9b44-8f692a85e10c")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R10")
 					(unit 1)
@@ -7774,7 +7774,7 @@
 			(uuid "a563b590-f95b-596f-bf35-b791cdd0751e")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R15")
 					(unit 1)
@@ -7853,7 +7853,7 @@
 			(uuid "2a839b54-6648-58cb-918b-665afd5cb78c")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R1")
 					(unit 1)
@@ -7932,7 +7932,7 @@
 			(uuid "3a6f6a80-ea19-58b7-bc3b-80df30093879")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R2")
 					(unit 1)
@@ -8011,7 +8011,7 @@
 			(uuid "e74c5d97-70ae-592b-a3f5-750941557fd6")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R20")
 					(unit 1)
@@ -8090,7 +8090,7 @@
 			(uuid "4b41af50-cba4-56b6-9ffa-cd8727dcb343")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R19")
 					(unit 1)
@@ -8169,7 +8169,7 @@
 			(uuid "f37993fe-c0ce-5cce-9a74-16b4436eaf7c")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R16")
 					(unit 1)
@@ -8248,7 +8248,7 @@
 			(uuid "77f52b20-6719-5dc0-aa9f-62558bfbb7df")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R14")
 					(unit 1)
@@ -8333,7 +8333,7 @@
 			(uuid "8a861874-27df-5fac-9abc-0f2eccbddf7a")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U12")
 					(unit 1)
@@ -8412,7 +8412,7 @@
 			(uuid "81a26729-6278-5f97-8feb-68e67bdc9d58")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R8")
 					(unit 1)
@@ -8489,7 +8489,7 @@
 			(uuid "a58ed608-255a-57e7-b81c-192f109ff254")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "#FLG001")
 					(unit 1)
@@ -8568,7 +8568,7 @@
 			(uuid "734cfcfb-73c0-5587-a3b4-1257763a6f94")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R18")
 					(unit 1)
@@ -8647,7 +8647,7 @@
 			(uuid "8e245c96-0bfd-5e67-b66c-e2061abe0196")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "R3")
 					(unit 1)
@@ -8774,7 +8774,7 @@
 			(uuid "74efdff2-87d6-56ac-9eb8-063ff1e7de44")
 		)
 		(instances
-			(project "base_direct_midi"
+			(project "absolute_turntable"
 				(path "/e7be61fd-0307-5570-809c-f8064a0663a7"
 					(reference "U1")
 					(unit 1)

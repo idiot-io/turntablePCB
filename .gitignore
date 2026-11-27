@@ -54,3 +54,6 @@ eagle.epf
 # KiCad local editor state
 *.kicad_prl
 
+# KiCad automatic project backups
+*-backups/
+

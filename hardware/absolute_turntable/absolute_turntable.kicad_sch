@@ -9,7 +9,7 @@
 		(comment 1 "Waveshare ESP32-S3-Zero | No mux or comparator")
 	)
 	(lib_symbols
-		(symbol "Connector_Audio:AudioJack3"
+		(symbol "Connector_Audio:AudioJack4"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -25,7 +25,7 @@
 					)
 				)
 			)
-			(property "Value" "AudioJack3"
+			(property "Value" "AudioJack4"
 				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+			(property "Description" "Audio Jack, 4 Poles (TRRS)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -68,7 +68,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "audio jack receptacle stereo headphones phones TRS connector"
+			(property "ki_keywords" "audio jack receptacle stereo headphones TRRS connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,10 +90,10 @@
 					)
 				)
 			)
-			(symbol "AudioJack3_0_1"
+			(symbol "AudioJack4_0_1"
 				(rectangle
-					(start -5.08 -5.08)
-					(end -6.35 -2.54)
+					(start -6.35 -5.08)
+					(end -7.62 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -104,7 +104,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.905 -2.54) (xy -1.27 -3.175) (xy -0.635 -2.54) (xy -0.635 0) (xy 2.54 0)
+						(xy -5.715 -5.08) (xy -5.08 -5.715) (xy -4.445 -5.08) (xy -4.445 2.54) (xy 2.54 2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -116,7 +116,19 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54) (xy 0.635 -3.175) (xy 1.27 -2.54) (xy 2.54 -2.54)
+						(xy -1.905 -5.08) (xy -1.27 -5.715) (xy -0.635 -5.08) (xy -0.635 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08) (xy 0.635 -5.715) (xy 1.27 -5.08) (xy 2.54 -5.08)
 					)
 					(stroke
 						(width 0.254)
@@ -128,7 +140,7 @@
 				)
 				(rectangle
 					(start 2.54 3.81)
-					(end -5.08 -5.08)
+					(end -6.35 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -139,7 +151,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy -3.175 -3.175) (xy -3.81 -2.54)
+						(xy 2.54 0) (xy -2.54 0) (xy -2.54 -5.08) (xy -3.175 -5.715) (xy -3.81 -5.08)
 					)
 					(stroke
 						(width 0.254)
@@ -150,7 +162,25 @@
 					)
 				)
 			)
-			(symbol "AudioJack3_1_1"
+			(symbol "AudioJack4_1_1"
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "R1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
@@ -161,7 +191,7 @@
 							)
 						)
 					)
-					(number "R"
+					(number "R2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -188,7 +218,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -2.54 180)
+					(at 5.08 -5.08 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -2434,6 +2464,10 @@
 		(uuid "d38852e2-7f62-5af0-a9d2-1645d5880488")
 	)
 	(no_connect
+		(at 242.57 146.05)
+		(uuid "eeec22b7-aa02-488c-81d9-c1d07e1f81a4")
+	)
+	(no_connect
 		(at 71.12 128.27)
 		(uuid "2169a548-ce94-5fd1-bbdb-81af4766fa5c")
 	)
@@ -2891,7 +2925,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 148.59) (xy 250.19 148.59)
+			(xy 242.57 151.13) (xy 250.19 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3491,7 +3525,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 146.05) (xy 250.19 146.05)
+			(xy 242.57 148.59) (xy 250.19 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4460,7 +4494,7 @@
 		(uuid "acd0cb4f-a37f-5e35-8ae2-d212a3c1a3e1")
 	)
 	(label "MIDI_TIP"
-		(at 250.19 148.59 0)
+		(at 250.19 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4500,7 +4534,7 @@
 		(uuid "bc4f30b1-9893-50c3-9657-8cf3d734ea7b")
 	)
 	(label "MIDI_RING"
-		(at 250.19 146.05 0)
+		(at 250.19 148.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5285,7 +5319,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Audio:AudioJack3")
+		(lib_id "Connector_Audio:AudioJack4")
 		(at 237.49 146.05 0)
 		(unit 1)
 		(body_style 1)
@@ -5305,7 +5339,7 @@
 				)
 			)
 		)
-		(property "Value" "TRS Type A"
+		(property "Value" "PJ-320D-4A"
 			(at 237.49 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5315,7 +5349,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal"
+		(property "Footprint" "Turntable:Jack_3.5mm_PJ-320D-4A_or_SJ-3523-SMT"
 			(at 237.49 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5326,7 +5360,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/47f01cfb735b61439fb6e15f9c9eccd4.pdf?productCode=C95562"
 			(at 237.49 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5337,7 +5371,7 @@
 				)
 			)
 		)
-		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+		(property "Description" "MIDI OUT; fit either PJ-320D-4A (primary) or SJ-3523-SMT"
 			(at 237.49 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5348,7 +5382,37 @@
 				)
 			)
 		)
-		(pin "R"
+		(property "MPN" "PJ-320D-4A"
+			(at 237.49 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Korean Hroparts Elec"
+			(at 237.49 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C95562"
+			(at 237.49 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "R2"
+			(uuid "c0bd5050-84fb-4c28-acdf-2fd5fd7a367c")
+		)
+		(pin "R1"
 			(uuid "822430d7-2720-595b-b8d7-b4a0ea79af98")
 		)
 		(pin "S"

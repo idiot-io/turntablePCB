@@ -22,6 +22,10 @@ local footprints. The matching wheel is
 - The passives follow the northeast placement pattern, mirrored for the
   northwest row. The ten series resistor outputs are routed on `B.Cu`
   without vias; local sensor circuits and power still need routing.
+- External 5 V and GND hand-solder pads sit on `B.Cu` beside the module, at
+  TP1 (181.5, 149.5, `USB_VBUS`) and TP2 (187.0, 149.5, `GND`). Each is a
+  2.0 × 2.5 mm exposed SMD pad with no paste; the GND pad merges into the
+  `B.Cu` ground zone, while the 5 V pad is intentionally left unrouted.
 - U1 pads 9, 8, 7, 5, and 4 carry `SENSE_7`, `SENSE_5`, `SENSE_3`,
   `SENSE_1`, and `SENSE_10`, respectively. Pads 10, 11, 12, 14, and 15 carry
   `SENSE_8`, `SENSE_6`, `SENSE_4`, `SENSE_2`, and `SENSE_9`. Update any

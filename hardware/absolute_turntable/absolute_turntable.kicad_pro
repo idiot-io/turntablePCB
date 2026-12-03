@@ -528,7 +528,7 @@
   "pcbnew": {
     "last_paths": {
       "idf": "",
-      "netlist": "",
+      "netlist": "./",
       "plot": "svg/",
       "specctra_dsn": "",
       "step": "",

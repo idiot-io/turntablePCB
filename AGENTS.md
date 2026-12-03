@@ -6,6 +6,7 @@
 - Use local KiCad 10 tools, not Konnect. On this Windows setup, `kicad-cli.exe` and the `python.exe` that imports `pcbnew` are in `C:\Program Files\KiCad\10.0\bin`. Close the PCB editor before scripted writes so it cannot overwrite them.
 - Keep the base within 100 × 100 mm and the wheel at 100 mm diameter. Preserve the ten Gray-code tracks and ten sensor centers across the two diagonal rows. Route bends with native KiCad arcs, not imported copper graphics.
 - `F.Cu` faces the wheel and must stay free of components and exposed pads. The QRE1113GRs are **reverse-mounted on `B.Cu`**, lenses facing through the routed cutouts. Their pad pattern is mirrored for hand soldering and intentionally has no paste apertures. See `hardware/absolute_turntable/DIAGONAL.md` for the mechanical checks a clean DRC cannot replace.
+- Use Solid outlines for imported filled `F.SilkS` polygons. Keep their zero stroke width and fill when reimporting artwork; dashed zero-width outlines make KiCad 10.0.8 generate oversized Gerbers.
 
 ## Check layout changes
 

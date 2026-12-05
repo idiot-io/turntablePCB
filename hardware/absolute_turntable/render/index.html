@@ -67,7 +67,7 @@
       event.currentTarget.textContent = showingBack ? 'Flip to back' : 'Flip to front';
     });
     viewer.addEventListener('load', () => {
-      const names = new Set(['White encoder disc', 'Black F.Silk ink', 'Black B.Silk ink']);
+      const names = new Set(['White encoder disc', 'Wheel guide metal', 'Black B.Silk ink']);
       const materials = viewer.model.materials.filter(m => names.has(m.name));
       original = materials.map(m => ({
         material: m, color: [...m.pbrMetallicRoughness.baseColorFactor], mode: m.alphaMode

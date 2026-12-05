@@ -4,29 +4,27 @@ Open `absolute_turntable.kicad_pro` to load the schematic, PCB, and
 local footprints. The matching wheel is
 [`wheel_quadrature_100mm_diagonal.svg`](../wheel_quadrature_100mm_diagonal.svg).
 
-- The 100 × 100 mm base carries a press-fit flanged ball bearing at the
+- The 100 × 100 mm base carries a flanged ball bearing at the
   center: MF63ZZ, 3 mm bore × 6 mm OD × 2.5 mm wide, flange Ø7.2 mm × 0.6 mm.
-  H3 is that bearing: a 6 mm press bore on the board center, with the flange
-  seating against the board face. `F.Cu` stays free of copper in the flange
-  zone. The Gray-code wheel screws through the 3 mm bore into a boss on the
-  wheel hub; the hub needs a clearance pocket for the flange so only the
-  bearing's inner ring turns with the wheel. The 6 mm bore leaves 2.07 mm of
-  FR-4 to the innermost cutout, so the press-fit interference does not bear on
-  the thin wall beside the sensor slot.
+  H3 is a nominal Ø6 mm unplated hole on the board center, with the flange
+  seating against the bottom face. Check the actual fit; the outer ring can
+  be bonded in place if the hole is loose. An M3 screw through the 3 mm bore
+  threads into the wheel hub. The hub and screw hardware clamp only the
+  inner ring, leaving the outer ring and shields clear.
 - The ten 3.5 × 3.1 mm sensor cutouts have 0.5 mm internal corner radii. The
-  two rows are 90° apart, each on a board diagonal, with 5.51 mm of FR-4
-  between cutouts in each row. Track radii run from 6.46 mm to 47.00 mm in
-  4.50 mm steps. The innermost cutout corner sits 5.07 mm from center,
-  clearing the Ø7.2 mm flange by 1.47 mm.
+  two rows are on board diagonals. U9 is 1 mm farther out than the original
+  grid, leaving 2.91 mm of FR-4 to the center bore, 2.31 mm to the nominal
+  flange edge, and 4.51 mm to the next cutout in its row.
 - In KiCad's top view, the northwest row carries U9, U7, U5, U3, U11
   (`SENSE_8`, `SENSE_6`, `SENSE_4`, `SENSE_2`, `SENSE_9`). The northeast row
   carries U8, U6, U4, U2, U12 (`SENSE_7`, `SENSE_5`, `SENSE_3`, `SENSE_1`,
-  `SENSE_10`). Both lists run from the spindle outward, at radii 6.46, 15.47,
+  `SENSE_10`). Both lists run from the spindle outward, at radii 7.46, 15.47,
   24.48, 33.49, and 42.50 mm (northwest) and 10.96, 19.97, 28.98, 37.99, and
   47.00 mm (northeast).
-- The wheel's `B.Silk - 10-bit Gray wheel` artwork is registered in the same
+- The wheel's Gray-code artwork is registered in the same
   top-view coordinates as the PCB. Gray bits 9 through 0 run from the spindle
-  outward, at the same 6.46 – 47.00 mm track radii. Odd bits are rotated −45°
+  outward, at the same 7.46 – 47.00 mm track radii. Bit 9 is 3.20 mm wide,
+  leaving about 0.20 mm to bit 8. Odd bits are rotated −45°
   for the northwest sensor row; even bits are rotated +45° for the northeast
   row. Check mirroring if printing from the opposite side. Hide the non-wheel
   reference layers when exporting.
@@ -64,11 +62,10 @@ hand soldering and has no stencil paste apertures. The pin-1 mark identifies
 the anode. Dry-fit a sensor and the TRS jack on a routed coupon before
 fabrication: check lead overlap, solder access, lens height, cutout corner
 radius, and locating-peg clearance. Each 3.5 × 3.1 mm cutout is registered to
-its sensor footprint; keep them coaxial when moving either. Press-fit the
-MF63ZZ into the center bore on a coupon first: confirm the 6 mm interference
-does not crack the FR-4 beside the innermost cutout, the flange seats flat,
-and the wheel hub pocket clears the flange through a full turn. Then test
-stripe contrast and RC timing.
+its sensor footprint; keep them coaxial when moving either. Fit the MF63ZZ
+into the center bore on a coupon first. Confirm the bottom flange seats flat
+and the wheel spins freely with the M3 screw tightened. Then test stripe
+contrast and RC timing.
 
 References: [Waveshare ESP32-S3-Zero resources][waveshare],
 [MIDI electrical specification][midi], and the

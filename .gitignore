@@ -60,3 +60,7 @@ eagle.epf
 # KiCad local history snapshots
 .history/
 
+hardware/absolute_turntable/svg/
+
+# Local agent configuration
+/opencode.json

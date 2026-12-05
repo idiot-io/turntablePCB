@@ -57,3 +57,6 @@ eagle.epf
 # KiCad automatic project backups
 *-backups/
 
+# KiCad local history snapshots
+.history/
+

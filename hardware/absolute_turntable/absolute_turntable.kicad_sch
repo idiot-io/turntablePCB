@@ -5100,7 +5100,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Turntable:QRE1113GR_OpticalSlot"
+		(property "Footprint" "Turntable:QRE1113GR_ReverseMount_RoutedSlot"
 			(at 238.76 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -5185,7 +5185,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Turntable:QRE1113GR_OpticalSlot"
+		(property "Footprint" "Turntable:QRE1113GR_ReverseMount_RoutedSlot"
 			(at 106.68 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5785,7 +5785,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Turntable:QRE1113GR_OpticalSlot"
+		(property "Footprint" "Turntable:QRE1113GR_ReverseMount_RoutedSlot"
 			(at 238.76 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5949,7 +5949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Turntable:QRE1113GR_OpticalSlot"
+		(property "Footprint" "Turntable:QRE1113GR_ReverseMount_RoutedSlot"
 			(at 40.64 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -6034,7 +6034,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Turntable:QRE1113GR_OpticalSlot"
+		(property "Footprint" "Turntable:QRE1113GR_ReverseMount_RoutedSlot"
 			(at 172.72 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -6119,7 +6119,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Turntable:QRE1113GR_OpticalSlot"
+		(property "Footprint" "Turntable:QRE1113GR_ReverseMount_RoutedSlot"
 			(at 106.68 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -6283,7 +6283,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Turntable:QRE1113GR_OpticalSlot"
+		(property "Footprint" "Turntable:QRE1113GR_ReverseMount_RoutedSlot"
 			(at 40.64 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -7156,7 +7156,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Turntable:QRE1113GR_OpticalSlot"
+		(property "Footprint" "Turntable:QRE1113GR_ReverseMount_RoutedSlot"
 			(at 172.72 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -7399,7 +7399,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Turntable:QRE1113GR_OpticalSlot"
+		(property "Footprint" "Turntable:QRE1113GR_ReverseMount_RoutedSlot"
 			(at 106.68 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -8351,7 +8351,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Turntable:QRE1113GR_OpticalSlot"
+		(property "Footprint" "Turntable:QRE1113GR_ReverseMount_RoutedSlot"
 			(at 172.72 110.49 0)
 			(hide yes)
 			(show_name no)

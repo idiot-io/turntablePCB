@@ -11,10 +11,10 @@ local footprints. The matching wheel is
   be bonded in place if the hole is loose. An M3 screw through the 3 mm bore
   threads into the wheel hub. The hub and screw hardware clamp only the
   inner ring, leaving the outer ring and shields clear.
-- The ten 3.5 × 3.1 mm sensor cutouts have 0.5 mm internal corner radii. The
+- The ten 3.75 × 3.5 mm sensor cutouts have 0.5 mm internal corner radii. The
   two rows are on board diagonals. U9 is 1 mm farther out than the original
-  grid, leaving 2.91 mm of FR-4 to the center bore, 2.31 mm to the nominal
-  flange edge, and 4.51 mm to the next cutout in its row.
+  grid, leaving approximately 2.71 mm of FR-4 to the center bore, 2.11 mm
+  to the nominal flange edge, and 4.11 mm to the next cutout in its row.
 - In KiCad's top view, the northwest row carries U9, U7, U5, U3, U11
   (`SENSE_8`, `SENSE_6`, `SENSE_4`, `SENSE_2`, `SENSE_9`). The northeast row
   carries U8, U6, U4, U2, U12 (`SENSE_7`, `SENSE_5`, `SENSE_3`, `SENSE_1`,
@@ -61,8 +61,9 @@ cutouts toward the wheel. The local footprint mirrors the lead pattern for
 hand soldering and has no stencil paste apertures. The pin-1 mark identifies
 the anode. Dry-fit a sensor and the TRS jack on a routed coupon before
 fabrication: check lead overlap, solder access, lens height, cutout corner
-radius, and locating-peg clearance. Each 3.5 × 3.1 mm cutout is registered to
-its sensor footprint; keep them coaxial when moving either. Fit the MF63ZZ
+radius, and locating-peg clearance. Each 3.75 × 3.5 mm cutout is part of its
+sensor footprint and moves with it. Pad-to-cutout clearance is 0.115 mm,
+below the 0.220 mm board rule; check the fab's capability. Fit the MF63ZZ
 into the center bore on a coupon first. Confirm the bottom flange seats flat
 and the wheel spins freely with the M3 screw tightened. Then test stripe
 contrast and RC timing.

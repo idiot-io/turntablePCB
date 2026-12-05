@@ -14,7 +14,33 @@
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+   id="namedview256"
+   pagecolor="#ffffff"
+   bordercolor="#666666"
+   borderopacity="1.0"
+   inkscape:showpageshadow="2"
+   inkscape:pageopacity="0.0"
+   inkscape:pagecheckerboard="0"
+   inkscape:deskcolor="#d1d1d1"
+   inkscape:document-units="mm"
+   inkscape:zoom="2.2547355"
+   inkscape:cx="100.677"
+   inkscape:cy="236.61312"
+   inkscape:window-width="1916"
+   inkscape:window-height="1012"
+   inkscape:window-x="0"
+   inkscape:window-y="66"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="diy-beat-guide"
+   showguides="true"
+   showgrid="false">
+    <sodipodi:guide
+   position="-39.358778,9.8700338"
+   orientation="0,-1"
+   id="guide259"
+   inkscape:locked="false" />
+  </sodipodi:namedview>
   <defs
    id="defs256">
     <clipPath
@@ -487,33 +513,7 @@
    d="m 224.807,87.113 h 183.448 v 140.19 H 224.807 Z" />
     </clipPath>
   </defs>
-  <sodipodi:namedview
-   id="namedview256"
-   pagecolor="#ffffff"
-   bordercolor="#666666"
-   borderopacity="1.0"
-   inkscape:showpageshadow="2"
-   inkscape:pageopacity="0.0"
-   inkscape:pagecheckerboard="0"
-   inkscape:deskcolor="#d1d1d1"
-   inkscape:document-units="mm"
-   inkscape:zoom="2.2547355"
-   inkscape:cx="100.677"
-   inkscape:cy="236.61312"
-   inkscape:window-width="1916"
-   inkscape:window-height="1012"
-   inkscape:window-x="0"
-   inkscape:window-y="66"
-   inkscape:window-maximized="1"
-   inkscape:current-layer="g658"
-   showguides="true"
-   showgrid="false">
-    <sodipodi:guide
-   position="-39.358778,9.8700338"
-   orientation="0,-1"
-   id="guide259"
-   inkscape:locked="false" />
-  </sodipodi:namedview>
+  
   <g
    id="g476"
    inkscape:groupmode="layer"
@@ -9583,7 +9583,7 @@
       <g
    id="gray-bit-9"
    fill="#000000"
-   transform="rotate(-45,50,50)">
+   transform="matrix(0.707107 -0.707107 0.707107 0.707107 -20.7107 50)">
         <path
    d="M 53.833448,58.209036 A 9.06,9.06 0 0 1 46.166552,41.790964 L 47.520529,44.690403 A 5.86,5.86 0 0 0 52.479471,55.309597 Z"
    id="path1" />

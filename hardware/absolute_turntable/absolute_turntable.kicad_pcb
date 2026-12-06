@@ -9261,7 +9261,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9408,7 +9408,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9422,7 +9422,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9436,7 +9436,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9450,7 +9450,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9464,7 +9464,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9478,7 +9478,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9492,7 +9492,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9506,7 +9506,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9520,7 +9520,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9534,7 +9534,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9562,7 +9562,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9576,7 +9576,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9590,7 +9590,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9604,7 +9604,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9618,7 +9618,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9632,7 +9632,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9646,7 +9646,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9660,7 +9660,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9674,7 +9674,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9688,7 +9688,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9702,7 +9702,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9716,7 +9716,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9730,7 +9730,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9744,7 +9744,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9758,7 +9758,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9772,7 +9772,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9786,7 +9786,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9800,7 +9800,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9814,7 +9814,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9828,7 +9828,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9842,7 +9842,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9856,7 +9856,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9870,7 +9870,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9884,7 +9884,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9898,7 +9898,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9912,7 +9912,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9926,7 +9926,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9940,7 +9940,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9954,7 +9954,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9968,7 +9968,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9982,7 +9982,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -9996,7 +9996,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10010,7 +10010,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10024,7 +10024,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10038,7 +10038,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10052,7 +10052,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10066,7 +10066,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10080,7 +10080,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10094,7 +10094,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10108,7 +10108,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10122,7 +10122,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10136,7 +10136,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10150,7 +10150,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10164,7 +10164,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10178,7 +10178,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10192,7 +10192,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10206,7 +10206,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10220,7 +10220,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10234,7 +10234,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10248,7 +10248,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10262,7 +10262,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10276,7 +10276,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10290,7 +10290,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10304,7 +10304,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10318,7 +10318,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10332,7 +10332,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10346,7 +10346,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10361,7 +10361,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10376,7 +10376,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10391,7 +10391,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10406,7 +10406,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10421,7 +10421,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10436,7 +10436,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10451,7 +10451,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10466,7 +10466,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10481,7 +10481,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10496,7 +10496,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10511,7 +10511,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10526,7 +10526,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10541,7 +10541,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10556,7 +10556,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10571,7 +10571,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10586,7 +10586,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10601,7 +10601,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10616,7 +10616,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10631,7 +10631,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10646,7 +10646,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10661,7 +10661,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10676,7 +10676,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10691,7 +10691,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10706,7 +10706,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10721,7 +10721,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10736,7 +10736,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10751,7 +10751,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10766,7 +10766,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10781,7 +10781,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10796,7 +10796,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10811,7 +10811,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10826,7 +10826,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10841,7 +10841,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10856,7 +10856,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10871,7 +10871,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10886,7 +10886,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10901,7 +10901,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10916,7 +10916,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -10931,7 +10931,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.SilkS")
@@ -14682,7 +14682,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14695,7 +14695,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14708,7 +14708,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14721,7 +14721,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14734,7 +14734,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14747,7 +14747,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14760,7 +14760,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14773,7 +14773,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14786,7 +14786,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14799,7 +14799,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14812,7 +14812,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14825,7 +14825,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14838,7 +14838,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14851,7 +14851,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14864,7 +14864,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14877,7 +14877,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14890,7 +14890,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14903,7 +14903,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14916,7 +14916,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14929,7 +14929,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14942,7 +14942,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14968,7 +14968,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14981,7 +14981,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -14994,7 +14994,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15007,7 +15007,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15020,7 +15020,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15033,7 +15033,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15046,7 +15046,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15059,7 +15059,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15072,7 +15072,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15085,7 +15085,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15098,7 +15098,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15111,7 +15111,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15124,7 +15124,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15137,7 +15137,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15150,7 +15150,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15163,7 +15163,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15176,7 +15176,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15189,7 +15189,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15202,7 +15202,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15215,7 +15215,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15228,7 +15228,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15241,7 +15241,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15254,7 +15254,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15267,7 +15267,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15280,7 +15280,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15293,7 +15293,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15306,7 +15306,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15319,7 +15319,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15332,7 +15332,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -15490,7 +15490,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -17690,7 +17690,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")
@@ -17712,7 +17712,7 @@
 		)
 		(stroke
 			(width 0)
-			(type dash)
+			(type solid)
 		)
 		(fill yes)
 		(layer "B.SilkS")

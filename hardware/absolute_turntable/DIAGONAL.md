@@ -61,8 +61,9 @@ hand soldering and has no stencil paste apertures. The pin-1 mark identifies
 the anode. Dry-fit a sensor and the TRS jack on a routed coupon before
 fabrication: check lead overlap, solder access, lens height, cutout corner
 radius, and locating-peg clearance. Each 3.75 × 3.5 mm cutout is part of its
-sensor footprint and moves with it. Pad-to-cutout clearance is 0.115 mm,
-below the 0.220 mm board rule; check the fab's capability. Fit the MF63ZZ
+sensor footprint and moves with it. The 0.79 × 1.13 mm pads have a nominal
+0.235 mm pad-to-cutout clearance against the 0.220 mm board rule. Confirm
+lead overlap and solderability on the routed coupon. Fit the MF63ZZ
 into the center bore on a coupon first. Confirm the bottom flange seats flat
 and the wheel spins freely with the M3 screw tightened. Then test stripe
 contrast and RC timing.

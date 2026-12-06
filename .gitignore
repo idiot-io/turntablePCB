@@ -64,3 +64,6 @@ hardware/absolute_turntable/svg/
 
 # Local agent configuration
 /opencode.json
+
+# Makefile outputs
+/build/

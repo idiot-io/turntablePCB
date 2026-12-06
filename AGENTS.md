@@ -18,6 +18,12 @@ From the repo root in PowerShell, refill, save, and check schematic parity in on
 
 - Schematic ERC has a known pin-type error for each stock QRE1113GR emitter tied to ground; investigate new findings separately. Use KiCad 10 for fabrication exports once routing and validation are complete.
 
+## Fabrication bundle
+
+`make fab` writes `build/fab/base-<hash>[-dirty].zip` and `build/fab/wheel-<hash>[-dirty].zip` (gitignored) with Gerbers, drill files, the base position CSV and BOM, and a manifest. The hash is the current commit; `-dirty` appears when that board's own sources have uncommitted changes. Run `make doctor` first to check `kicad-cli` and `zip`. On Windows, run make from Git Bash and pass `KICAD_CLI='C:/Program Files/KiCad/10.0/bin/kicad-cli.exe'`.
+
+The base position file uses KiCad's auxiliary origin, so Y is negative; convert it before handing a CPL to an assembly house. The wheel board has no BOM.
+
 ## Firmware boundary
 
 - This revision has no matching firmware in the repository. All ten sensor inputs use direct RC readout: charge each channel, then time and threshold its decay before decoding. Use the diagonal schematic for the GPIO map; a comparator-output PCNT sketch cannot read these inputs directly.

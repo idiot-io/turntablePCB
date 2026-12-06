@@ -29,11 +29,11 @@ local footprints. The matching wheel is
   row. Check mirroring if printing from the opposite side. Hide the non-wheel
   reference layers when exporting.
 - The ESP32 module and TRS jack are on `B.Cu`, with both ports facing the
-  bottom edge in KiCad's top view. The old USB power and MIDI TX traces
-  still need reconnecting after the module was moved.
+  bottom edge in KiCad's top view. USB power and MIDI TX are routed on
+  `B.Cu` after the module was moved.
 - The passives follow the northeast placement pattern, mirrored for the
   northwest row. The ten series resistor outputs are routed on `B.Cu`
-  without vias; local sensor circuits and power still need routing.
+  without vias; the local sensor circuits and power are routed as well.
 - External 5 V and GND hand-solder pads sit on `B.Cu` beside the module, at
   TP1 (181.5, 149.5, `USB_VBUS`) and TP2 (187.0, 149.5, `GND`). Each is a
   2.0 × 2.5 mm exposed SMD pad with no paste; the GND pad merges into the
@@ -51,9 +51,8 @@ local footprints. The matching wheel is
   5 V side. R19 holds its gate low during reset. The circuit inverts, so
   firmware must invert the UART TX polarity.
 
-Before fabrication, route and refill, then rerun DRC with schematic parity.
-The moved sensor cells leave local sensor↔capacitor↔resistor traces to
-reconnect, and the 5 V pad stays intentionally unrouted. The stock QRE1113GR
+Routing is complete. Before fabrication, refill the zones and rerun DRC with
+schematic parity. The 5 V pad stays intentionally unrouted. The stock QRE1113GR
 symbol's grounded emitter is a known schematic ERC issue.
 
 The QRE1113GRs are reverse-mounted on `B.Cu`, with lenses pointing through the

@@ -114,7 +114,6 @@ fab-wheel: | $(FAB_WHEEL) ## Gerbers and drill files for the wheel board
 fab: fab-base fab-wheel ## Build both fabrication bundles
 	@echo
 	@echo "  bundles: $(FAB)/$(BASE_ZIP), $(FAB)/$(WHEEL_ZIP)"
-	@echo "  note:    the diagonal base is still mid-routing; review the README"
 
 clean: ## Remove build/
 	rm -rf $(BUILD)

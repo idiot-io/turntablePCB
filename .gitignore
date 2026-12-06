@@ -67,3 +67,7 @@ hardware/absolute_turntable/svg/
 
 # Makefile outputs
 /build/
+
+# Python bytecode
+__pycache__/
+*.py[co]

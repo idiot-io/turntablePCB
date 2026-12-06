@@ -24,6 +24,10 @@ From the repo root in PowerShell, refill, save, and check schematic parity in on
 
 The base position file uses KiCad's auxiliary origin, so Y is negative; convert it before handing a CPL to an assembly house. The wheel board has no BOM.
 
+## Interactive viewer
+
+`make viewer` exports both boards with `kicad-cli pcb export glb`, rebuilds the two assembly GLBs and `viewer.json` under `hardware/absolute_turntable/render/`, and needs `python3`. The brass risers and the wheel animation live in the tracked `viewer-extras.glb`; board geometry, masks and silkscreen come from the fresh exports. `make viewer-preview` additionally regenerates `preview.png` and needs Blender.
+
 ## Firmware boundary
 
 - This revision has no matching firmware in the repository. All ten sensor inputs use direct RC readout: charge each channel, then time and threshold its decay before decoding. Use the diagonal schematic for the GPIO map; a comparator-output PCNT sketch cannot read these inputs directly.

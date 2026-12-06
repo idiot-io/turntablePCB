@@ -29,8 +29,20 @@
   <model-viewer src="./white-wheel-flipped-b-silk.glb" camera-controls autoplay shadow-intensity="1"
     exposure="1" camera-orbit="35deg 65deg auto" alt="Animated turntable PCB and Gray-code wheel">
   </model-viewer>
-  <footer>Git: b8091f5 · working tree modified</footer>
+  <footer><span id="build">Git: cadd7e6 · build 2026-12-06</span></footer>
   <script>
+    const build = document.querySelector('#build');
+    fetch('./viewer.json', {cache: 'no-cache'})
+      .then(response => response.ok ? response.json() : null)
+      .then(info => {
+        if (!info) return;
+        const parts = [];
+        if (info.git) parts.push(`Git: ${info.git}`);
+        if (info.generated) parts.push(`build ${info.generated}`);
+        if (info.dirty) parts.push('working tree modified');
+        build.textContent = parts.join(' · ');
+      })
+      .catch(() => {});
     const viewer = document.querySelector('model-viewer');
     const checkbox = document.querySelector('#wheel');
     const flipWheel = document.querySelector('#flip-wheel');

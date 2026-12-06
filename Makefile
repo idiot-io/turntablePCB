@@ -4,10 +4,12 @@
 # On Windows, run make from Git Bash and point KICAD_CLI at the executable:
 #   make KICAD_CLI='C:/Program Files/KiCad/10.0/bin/kicad-cli.exe' fab
 #
-# Outputs land in build/fab/ (gitignored); no target here modifies the
-# tracked board or schematic sources.
+# Build outputs land in build/ (gitignored). The viewer targets rewrite the
+# tracked render assets; no target modifies the board or schematic sources.
 
 KICAD_CLI ?= kicad-cli
+PYTHON    ?= python3
+BLENDER   ?= blender
 BUILD     ?= build
 
 BASE_DIR   := hardware/absolute_turntable
@@ -20,6 +22,9 @@ WHEEL_SVG  := hardware/wheel_quadrature_100mm_diagonal.svg
 FAB        := $(BUILD)/fab
 FAB_BASE   := $(FAB)/base
 FAB_WHEEL  := $(FAB)/wheel
+
+VIEWER_DIR   := $(BASE_DIR)/render
+VIEWER_BUILD := $(BUILD)/viewer
 
 # Bundle names carry the commit, plus -dirty when that board's sources have
 # uncommitted changes (the Makefile and docs do not count).
@@ -43,22 +48,28 @@ WHEEL_LAYERS := B.SilkS,F.Mask,B.Mask,F.Cu,B.Cu,Edge.Cuts
 SHELL := /bin/sh
 .DEFAULT_GOAL := help
 .DELETE_ON_ERROR:
-.PHONY: help doctor bom fab fab-base fab-wheel clean
+.PHONY: help doctor bom fab fab-base fab-wheel viewer viewer-preview clean
 
 ifeq ($(wildcard $(BASE_PCB)),)
 $(error run make from the repository root)
 endif
 
 help: ## List targets
-	@awk 'BEGIN {FS = ":.*## "} /^[a-z][a-z-]*:.*## / {printf "  %-10s %s\n", $$1, $$2}' $(MAKEFILE_LIST)
+	@awk 'BEGIN {FS = ":.*## "} /^[a-z][a-z-]*:.*## / {printf "  %-14s %s\n", $$1, $$2}' $(MAKEFILE_LIST)
 
-doctor: ## Check kicad-cli and zip
+doctor: ## Check kicad-cli, zip, python3 and Blender
 	@v=$$("$(KICAD_CLI)" version | head -1); \
 	case "$$v" in \
 		10.*) printf '  kicad-cli  %s\n' "$$v" ;; \
 		*) printf '  kicad-cli  %s (expected 10.x)\n' "$$v"; exit 1 ;; \
 	esac
 	@command -v zip >/dev/null || { echo '  zip        missing (needed to bundle)'; exit 1; }
+	@command -v "$(PYTHON)" >/dev/null || { echo "  $(PYTHON)  missing (needed for viewer)"; exit 1; }
+	@if command -v "$(BLENDER)" >/dev/null; then \
+		printf '  blender    %s\n' "$$("$(BLENDER)" --version | head -1)"; \
+	else \
+		echo '  blender    missing (viewer-preview only)'; \
+	fi
 	@echo '  ok'
 
 $(FAB_BASE) $(FAB_WHEEL):
@@ -113,6 +124,19 @@ fab-wheel: | $(FAB_WHEEL) ## Gerbers and drill files for the wheel board
 	fi
 	@cd $(FAB_WHEEL) && zip -qrX $(abspath $(FAB))/$(WHEEL_ZIP) .
 	@echo "  -> $(FAB)/$(WHEEL_ZIP)"
+
+viewer: ## Rebuild the interactive 3D viewer GLBs
+	@mkdir -p $(VIEWER_BUILD)
+	"$(KICAD_CLI)" pcb export glb --include-silkscreen --include-soldermask -o $(VIEWER_BUILD)/base.glb $(BASE_PCB)
+	"$(KICAD_CLI)" pcb export glb --include-silkscreen --include-soldermask -o $(VIEWER_BUILD)/wheel.glb $(WHEEL_PCB)
+	$(PYTHON) $(VIEWER_DIR)/build_viewer.py --base $(VIEWER_BUILD)/base.glb --wheel $(VIEWER_BUILD)/wheel.glb --out-dir $(VIEWER_DIR)
+	@rev=$$(git rev-parse --short HEAD 2>/dev/null || echo nogit); \
+		printf '{"git":"%s","generated":"%s"}\n' "$$rev" "$$(date -u +%Y-%m-%d)" > $(VIEWER_DIR)/viewer.json
+	@echo "  -> $(VIEWER_DIR)/white-wheel-*.glb"
+
+viewer-preview: viewer ## Render the README preview (requires Blender)
+	"$(BLENDER)" -b -noaudio -P $(VIEWER_DIR)/render_preview.py -- $(VIEWER_DIR)/white-wheel-flipped-b-silk.glb $(VIEWER_DIR)/preview.png
+	@echo "  -> $(VIEWER_DIR)/preview.png"
 
 fab: fab-base fab-wheel ## Build both fabrication bundles
 	@echo

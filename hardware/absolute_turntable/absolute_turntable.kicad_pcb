@@ -37348,7 +37348,7 @@
 	(via
 		(at 169.5 146.5)
 		(size 0.6)
-		(drill 0.4)
+		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/+3V3")
 		(uuid "32a3323f-9d4f-4f7e-ad54-562616add1e3")
@@ -37356,7 +37356,7 @@
 	(via
 		(at 179 64.499995)
 		(size 0.6)
-		(drill 0.4)
+		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/+3V3")
 		(uuid "4c315bd5-f3bf-4fe1-bc89-9dce6708b668")
@@ -37364,7 +37364,7 @@
 	(via
 		(at 115.896447 120.25)
 		(size 0.6)
-		(drill 0.4)
+		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/+3V3")
 		(uuid "76f9a3e9-a087-43f9-bce1-1d18ab1a1bfb")

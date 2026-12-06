@@ -32,7 +32,10 @@ WHEEL_ZIP   := wheel-$(GIT_REV)$(if $(strip $(WHEEL_DIRTY)),-dirty).zip
 # Base board is hand-soldered, so no paste layers are plotted.
 BASE_LAYERS  := F.Cu,B.Cu,F.SilkS,B.SilkS,F.Mask,B.Mask,Edge.Cuts
 # Wheel: code on B.SilkS, guide rings on F.Mask, netless planes both sides.
-WHEEL_LAYERS := B.SilkS,F.Mask,F.Cu,B.Cu,Edge.Cuts
+# B.Mask has no artwork of its own, but the M3 mounting hole opens on *.Mask,
+# so the layer is real and must be plotted — fab houses reject bundles without
+# a bottom mask.
+WHEEL_LAYERS := B.SilkS,F.Mask,B.Mask,F.Cu,B.Cu,Edge.Cuts
 
 # The position CSV uses KiCad's auxiliary origin, so Y is negative. If the
 # assembly house wants a positive-Y CPL, transform it before ordering.

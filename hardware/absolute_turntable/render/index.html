@@ -6,29 +6,59 @@
   <title>Turntable assembly</title>
   <script type="module" src="./model-viewer.min.js"></script>
   <style>
-    body { margin: 0; background: #191d22; color: #eee; font: 15px system-ui, sans-serif; }
-    header { padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    body { margin: 0; height: 100dvh; display: flex; flex-direction: column; background: #191d22; color: #eee; font: 15px system-ui, sans-serif; }
+    header { padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
     h1 { font-size: 17px; margin: 0; }
     p { margin: 0; color: #bbc4cc; }
-    model-viewer { width: 100%; height: calc(100dvh - 86px); min-height: 360px; background: #30363d; }
+    model-viewer { width: 100%; height: 0; min-height: 180px; flex: 1 0 180px; background: #30363d; }
     a { color: #adceff; }
     footer { color: #aab2ba; padding: 5px 20px; font-size: 12px; }
     label, button { cursor: pointer; white-space: nowrap; }
     button { background: #49525c; color: #fff; border: 1px solid #77828d; border-radius: 4px; padding: 5px 10px; }
+    .simulator { box-sizing: border-box; width: 100%; padding: 10px 20px; max-width: 1240px; margin: 0 auto; }
+    .simulator h2 { margin: 0 0 8px; font-size: 18px; }
+    .readout { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 8px 0; font-variant-numeric: tabular-nums; }
+    .readout strong { color: #fff; font-family: ui-monospace, monospace; }
+    .plot { position: relative; margin: 6px 0 4px; border: 1px solid #77828d; background: #000; }
+    .plot canvas { display: block; width: 100%; height: clamp(60px, 12dvh, 120px); image-rendering: pixelated; }
+    .marker { position: absolute; top: 0; bottom: 0; width: 2px; background: #00cfff; box-shadow: 0 0 0 1px #000; pointer-events: none; }
+    .axis { display: flex; justify-content: space-between; font-size: 12px; }
+    .simulator input[type=range] { width: 100%; margin: 6px 0; }
+    .note { font-size: 12px; line-height: 1.5; }
   </style>
 </head>
 <body>
   <header>
     <h1>Turntable assembly</h1>
-    <label><input id="wheel" type="checkbox" checked disabled> Show wheel</label>
+    <button id="wheel" type="button" disabled>Hide wheel</button>
     <button id="flip-wheel" type="button" disabled>Unflip wheel</button>
     <button id="flip" type="button">Flip to back</button>
     <button id="animation" type="button" disabled>Stop animation</button>
+    <button id="show-simulator" type="button">Hide simulator</button>
     <p>Drag to rotate · scroll or pinch to zoom · <a href="./white-wheel-flipped-b-silk.glb" download>Download GLB</a></p>
   </header>
   <model-viewer src="./white-wheel-flipped-b-silk.glb" camera-controls autoplay shadow-intensity="1"
     exposure="1" camera-orbit="35deg 65deg auto" alt="Animated turntable PCB and Gray-code wheel">
   </model-viewer>
+  <section class="simulator" aria-labelledby="simulator-title">
+    <h2 id="simulator-title">10-bit Gray-code simulator</h2>
+    <p>Ideal wheel position, synchronized with the animation. Drag the slider to seek.</p>
+    <div class="readout">
+      <span>Position: <strong id="position">0 / 1023</strong></span>
+      <span>Angle: <strong id="angle">0.00°</strong></span>
+      <span>Binary: <strong id="binary">0000000000</strong></span>
+      <span>Gray: <strong id="gray">0000000000</strong></span>
+    </div>
+    <label for="seek">Wheel position</label>
+    <input id="seek" type="range" min="0" max="1023" value="0" disabled>
+    <p>Bit 9 (MSB) at top · white = 1 · cyan line = current position</p>
+    <div class="plot">
+      <canvas id="gray-plot" width="1024" height="10" role="img" aria-label="Ten-bit Gray code across 1024 positions, with current position marked"></canvas>
+      <div class="marker" id="marker"></div>
+    </div>
+    <div class="axis"><span>0</span><span>1023</span></div>
+    <p class="note">Adapted to 10 bits from the <a href="https://datagenetics.com/blog/november32014/gray.png">Gray-code diagram</a> in <a href="https://datagenetics.com/blog/november32014/">DataGenetics: Gray Codes</a>. Position zero is the animation start, not a calibrated sensor reading. This ideal simulation does not model optical polarity, RC timing, or sensor alignment.</p>
+  </section>
   <footer><span id="build">Git: cadd7e6 · build 2026-12-06</span></footer>
   <script>
     const build = document.querySelector('#build');
@@ -44,11 +74,53 @@
       })
       .catch(() => {});
     const viewer = document.querySelector('model-viewer');
-    const checkbox = document.querySelector('#wheel');
+    const wheelButton = document.querySelector('#wheel');
     const flipWheel = document.querySelector('#flip-wheel');
     const animation = document.querySelector('#animation');
+    const showSimulator = document.querySelector('#show-simulator');
+    const simulator = document.querySelector('.simulator');
+    showSimulator.addEventListener('click', () => {
+      simulator.hidden = !simulator.hidden;
+      showSimulator.textContent = simulator.hidden ? 'Show simulator' : 'Hide simulator';
+    });
+    const seek = document.querySelector('#seek');
+    const plot = document.querySelector('#gray-plot');
+    const context = plot.getContext('2d');
+    const marker = document.querySelector('#marker');
+    const positionText = document.querySelector('#position');
+    const angleText = document.querySelector('#angle');
+    const binaryText = document.querySelector('#binary');
+    const grayText = document.querySelector('#gray');
+    const bits = value => value.toString(2).padStart(10, '0');
+    for (let position = 0; position < 1024; position++) {
+      const gray = position ^ (position >> 1);
+      for (let bit = 9; bit >= 0; bit--) {
+        context.fillStyle = gray & (1 << bit) ? '#fff' : '#000';
+        context.fillRect(position, 9 - bit, 1, 1);
+      }
+    }
+    function updateReadout() {
+      if (viewer.loaded && viewer.duration > 0) {
+        const phase = ((viewer.currentTime / viewer.duration) % 1 + 1) % 1;
+        const position = Math.floor(phase * 1024);
+        positionText.textContent = `${position} / 1023`;
+        angleText.textContent = `${(phase * 360).toFixed(2)}°`;
+        binaryText.textContent = bits(position);
+        grayText.textContent = bits(position ^ (position >> 1));
+        seek.value = position;
+        marker.style.left = `${(position + 0.5) / 1024 * 100}%`;
+      }
+      requestAnimationFrame(updateReadout);
+    }
+    seek.addEventListener('input', () => {
+      if (viewer.duration > 0) {
+        viewer.currentTime = Number(seek.value) / 1024 * viewer.duration;
+      }
+    });
+    requestAnimationFrame(updateReadout);
     let flipped = true;
     let playing = true;
+    let wheelVisible = true;
     let original = [];
     animation.addEventListener('click', () => {
       playing = !playing;
@@ -57,18 +129,23 @@
     });
     function updateWheelVisibility() {
       for (const {material, color, mode} of original) {
-        material.setAlphaMode(checkbox.checked ? mode : 'BLEND');
+        material.setAlphaMode(wheelVisible ? mode : 'BLEND');
         material.pbrMetallicRoughness.setBaseColorFactor([
-          color[0], color[1], color[2], checkbox.checked ? color[3] : 0
+          color[0], color[1], color[2], wheelVisible ? color[3] : 0
         ]);
       }
     }
-    checkbox.addEventListener('change', updateWheelVisibility);
+    wheelButton.addEventListener('click', () => {
+      wheelVisible = !wheelVisible;
+      wheelButton.textContent = wheelVisible ? 'Hide wheel' : 'Show wheel';
+      updateWheelVisibility();
+    });
     flipWheel.addEventListener('click', () => {
       flipped = !flipped;
       flipWheel.disabled = true;
-      checkbox.disabled = true;
+      wheelButton.disabled = true;
       animation.disabled = true;
+      seek.disabled = true;
       flipWheel.textContent = flipped ? 'Unflip wheel' : 'Flip wheel';
       viewer.src = flipped ? './white-wheel-flipped-b-silk.glb' : './white-wheel-updated-b-silk.glb';
     });
@@ -88,9 +165,10 @@
         console.error('Wheel materials not found:', materials.map(m => m.name));
         return;
       }
-      checkbox.disabled = false;
+      wheelButton.disabled = false;
       flipWheel.disabled = false;
       animation.disabled = false;
+      seek.disabled = false;
       if (playing) viewer.play(); else viewer.pause();
       updateWheelVisibility();
     });

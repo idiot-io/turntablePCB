@@ -6,6 +6,9 @@ A 100 mm optical rotary encoder with diagonal sensor rows and direct RC readout.
 
 [Open the interactive 3D viewer](https://graycode.z.idiot.io/) to rotate the assembly,
 show or hide the wheel, flip it to the guide face, and start or stop the animation.
+Below the model, an ideal 10-bit Gray-code simulator follows the animation and
+lets you seek to a position. Its zero is the animation start, not a calibrated
+sensor reading; it does not simulate the optical sensors or RC timing.
 
 ![KiCad 3D view of the turntable base board, showing the front silkscreen and diagonal sensor openings](hardware/absolute_turntable/board-3d.png)
 

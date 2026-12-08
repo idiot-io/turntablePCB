@@ -29,18 +29,15 @@
 </head>
 <body>
   <header>
-    <h1>Turntable assembly</h1>
+    <h1><a href="https://github.com/idiot-io/turntablePCB">graycodePCB</a></h1>
     <button id="wheel" type="button" disabled>Hide wheel</button>
-    <button id="flip-wheel" type="button" disabled>Unflip wheel</button>
-    <button id="flip" type="button">Flip to back</button>
     <button id="animation" type="button" disabled>Stop animation</button>
-    <button id="show-simulator" type="button">Hide simulator</button>
-    <p>Drag to rotate · scroll or pinch to zoom · <a href="./white-wheel-flipped-b-silk.glb" download>Download GLB</a></p>
+    <button id="show-simulator" type="button">Show simulator</button>
   </header>
   <model-viewer src="./white-wheel-flipped-b-silk.glb" camera-controls autoplay shadow-intensity="1"
     exposure="1" camera-orbit="35deg 65deg auto" alt="Animated turntable PCB and Gray-code wheel">
   </model-viewer>
-  <section class="simulator" aria-labelledby="simulator-title">
+  <section class="simulator" aria-labelledby="simulator-title" hidden>
     <h2 id="simulator-title">10-bit Gray-code simulator</h2>
     <p>Ideal wheel position, synchronized with the animation. Drag the slider to seek.</p>
     <div class="readout">
@@ -75,7 +72,6 @@
       .catch(() => {});
     const viewer = document.querySelector('model-viewer');
     const wheelButton = document.querySelector('#wheel');
-    const flipWheel = document.querySelector('#flip-wheel');
     const animation = document.querySelector('#animation');
     const showSimulator = document.querySelector('#show-simulator');
     const simulator = document.querySelector('.simulator');
@@ -118,7 +114,6 @@
       }
     });
     requestAnimationFrame(updateReadout);
-    let flipped = true;
     let playing = true;
     let wheelVisible = true;
     let original = [];
@@ -140,21 +135,6 @@
       wheelButton.textContent = wheelVisible ? 'Hide wheel' : 'Show wheel';
       updateWheelVisibility();
     });
-    flipWheel.addEventListener('click', () => {
-      flipped = !flipped;
-      flipWheel.disabled = true;
-      wheelButton.disabled = true;
-      animation.disabled = true;
-      seek.disabled = true;
-      flipWheel.textContent = flipped ? 'Unflip wheel' : 'Flip wheel';
-      viewer.src = flipped ? './white-wheel-flipped-b-silk.glb' : './white-wheel-updated-b-silk.glb';
-    });
-    document.querySelector('#flip').addEventListener('click', event => {
-      const orbit = viewer.getCameraOrbit();
-      const showingBack = orbit.phi > Math.PI / 2;
-      viewer.cameraOrbit = `${orbit.theta}rad ${showingBack ? 35 : 145}deg ${orbit.radius}m`;
-      event.currentTarget.textContent = showingBack ? 'Flip to back' : 'Flip to front';
-    });
     viewer.addEventListener('load', () => {
       const names = new Set(['White encoder disc', 'Wheel guide metal', 'Black B.Silk ink']);
       const materials = viewer.model.materials.filter(m => names.has(m.name));
@@ -166,7 +146,6 @@
         return;
       }
       wheelButton.disabled = false;
-      flipWheel.disabled = false;
       animation.disabled = false;
       seek.disabled = false;
       if (playing) viewer.play(); else viewer.pause();

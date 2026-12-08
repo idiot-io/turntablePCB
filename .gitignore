@@ -71,3 +71,9 @@ hardware/absolute_turntable/svg/
 # Python bytecode
 __pycache__/
 *.py[co]
+
+# ESP-IDF local build and configuration
+/firmware/build/
+/firmware/managed_components/
+/firmware/sdkconfig
+/firmware/sdkconfig.old

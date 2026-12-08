@@ -16,7 +16,9 @@ sensor reading; it does not simulate the optical sensors or RC timing.
 - Use the matching [diagonal wheel artwork](hardware/wheel_quadrature_100mm_diagonal.svg).
 - Read the [layout and bring-up notes](#diagonal-direct-rc--midi-revision) before exporting artwork or building firmware.
 
-Routing is complete; check the fabrication notes below before ordering. Firmware for this revision is not included. Older revisions are available in Git history.
+Routing is complete; check the fabrication notes below before ordering. The
+[ESP-IDF firmware](firmware/README.md) supports this revision; it requires
+sensor calibration and hardware bring-up.
 
 ## Diagonal direct RC + MIDI revision
 

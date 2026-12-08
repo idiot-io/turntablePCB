@@ -30,4 +30,4 @@ The base position file uses KiCad's auxiliary origin, so Y is negative; convert 
 
 ## Firmware boundary
 
-- This revision has no matching firmware in the repository. All ten sensor inputs use direct RC readout: charge each channel, then time and threshold its decay before decoding. Use the diagonal schematic for the GPIO map; a comparator-output PCNT sketch cannot read these inputs directly.
+- The ESP-IDF firmware in `firmware/` targets this revision. All ten sensor inputs use direct RC readout: charge each channel, then time and threshold its decay before decoding. Use the diagonal schematic for the GPIO map; a comparator-output PCNT sketch cannot read these inputs directly.

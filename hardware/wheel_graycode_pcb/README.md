@@ -21,6 +21,13 @@ the front face expose metal.
 
 ## Layers
 
+In the SVG, `F.silk` contains front-face guide rings and rim dots that help
+users paint their own codes, whether Gray code or another pattern. These marks
+are not themselves the encoder code. `B.Silk - 10-bit Gray wheel` contains the
+back-silkscreen encoder pattern, which faces the reflectance sensors. The
+table below describes how the current PCB implements that artwork; its front
+guides are mask openings, not front silkscreen.
+
 | PCB layer | Wheel SVG layer | Content |
 |-----------|-----------------|---------|
 | `B.SilkS` | `B.Silk - 10-bit Gray wheel` | Ten Gray-code tracks, 32 sectors each, bits 9 (inside) to 0 (outside) |
